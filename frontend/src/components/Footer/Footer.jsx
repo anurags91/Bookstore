@@ -22,7 +22,7 @@ const SOCIALS = [
 const SHOP_LINKS = [
   { label: "All Books", to: "/all-books" },
   { label: "Cart", to: "/cart" },
-  { label: "Favourites", to: "/profil" },
+  { label: "Favourites", to: "/profile" },
   { label: "My Orders", to: "/profile/orderHistory" },
 ];
 
