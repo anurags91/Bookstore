@@ -22,15 +22,15 @@ const SOCIALS = [
 const SHOP_LINKS = [
   { label: "All Books", to: "/all-books" },
   { label: "Cart", to: "/cart" },
-  { label: "Favourites", to: "/profile/favourites" },
+  { label: "Favourites", to: "/profil" },
   { label: "My Orders", to: "/profile/orderHistory" },
 ];
 
 const COMPANY_LINKS = [
-  { label: "About Us", to: "/about" },
-  { label: "Contact", to: "/contact" },
-  { label: "Privacy Policy", to: "/privacy" },
-  { label: "Terms of Service", to: "/terms" },
+  { label: "About Us", to: "/about-us" },
+  // { label: "Contact", to: "/contact" },
+  // { label: "Privacy Policy", to: "/privacy" },
+  // { label: "Terms of Service", to: "/terms" },
 ];
 
 const linkClass =
