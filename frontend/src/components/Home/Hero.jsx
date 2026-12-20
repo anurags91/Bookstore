@@ -74,12 +74,12 @@ function Hero() {
             >
               Discover Books
             </Link>
-            <Link
+            {/* <Link
               to="/categories"
               className="rounded-full border border-yellow-500 px-8 py-3 text-base font-semibold text-yellow-600 transition hover:bg-yellow-50 sm:text-lg"
             >
               Browse Categories
-            </Link>
+            </Link> */}
           </div>
 
           {/* Stats */}
